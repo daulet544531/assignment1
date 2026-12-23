@@ -7,7 +7,7 @@ public class Main {
         products[0].setCategory("Electronics");
         products[0].setPrice(210000);
 
-        products[1] = new Product("Desk", "Furniture", 48000);
+        products[1] = new Product("Desk", "Furniture", 27000);
 
         products[2] = new Product();
         products[2].setName("Pen");
@@ -16,9 +16,6 @@ public class Main {
 
         products[3] = new Product("Headphones", "Electronics", 27000);
         products[4] = new Product("Water Bottle", "Accessories", 6500);
-
-        System.out.println("===== PRODUCT MANAGEMENT SYSTEM =====");
-        System.out.println();
 
         for (int i = 0; i < products.length; i++) {
             System.out.println(products[i]);
